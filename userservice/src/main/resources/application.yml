@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: user-service
+
+  datasource:
+    url: jdbc:postgresql://dpg-d33dnabe5dus73e75d7g-a.oregon-postgres.render.com:5432/ai_fitness_user_microservice
+    username: ai_fitness_user_microservice_user
+    password: UpeGUpcP50Zf4MVirK4Ir3bs88OrlS0M
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8081
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
